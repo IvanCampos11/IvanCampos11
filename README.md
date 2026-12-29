@@ -10,7 +10,7 @@ I'm a software developer in Savannah, GA. I build self-hosted software, mostly i
 
 **[IronDrive](https://github.com/IvanCampos11/IronDrive)** is self-hosted file storage with encryption at rest, shared spaces and integrity checks.
 
-All three are in active development, with pre-release builds on their release pages.
+All three are in active development, with builds on their release pages.
 
 ## Tools I use
 
